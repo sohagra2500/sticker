@@ -1,0 +1,6 @@
+{
+  "name": "Zebra ZT230 Label Printer",
+  "description": "Batch Label Print System for Zebra ZT230 industrial printer. Supports 1-Up/3-Up circular labels, drag-and-drop template designer, Excel import, and direct ZPL printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
